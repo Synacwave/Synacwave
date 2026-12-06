@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Google+Sans&weight=600&size=28&duration=4000&pause=1000&color=60A5FA&center=true&vCenter=true&width=620&lines=Hi+%F0%9F%91%8B+I'm+David+Jidechukwu+Abugu;Also+known+as+GREAT+EXPECTATIONS;Building+in+the+dark+mode" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Google+Sans&weight=600&size=26&duration=4000&pause=1000&color=60A5FA&center=true&vCenter=true&width=640&lines=Hi+%F0%9F%91%8B+I'm+David+Jidechukwu+Abugu;GREAT+EXPECTATIONS+on+the+beat;Metro+type+energy+in+the+code;Building+bots+that+hit+different" alt="Typing SVG" />
   </a>
 </p>
 
@@ -19,7 +19,7 @@
 </div>
 
 <p align="center">
-  <img src="https://i.ibb.co/gbjjJDmL/photo-2026-10-05-10-49-04-7693134064701669408.jpg" width="320" style="border-radius:12px; border:1px solid #1e293b;" alt="Personal"/>
+  <img src="https://i.ibb.co/gbjjJDmL/photo-2026-10-05-10-49-04-7693134064701669408.jpg" width="300" alt="GREAT EXPECTATIONS" style="border-radius: 16px; border: 1px solid #1e293b;"/>
 </p>
 
 <p align="center">
@@ -62,14 +62,14 @@
 <br>
 
 <div align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical&quote=I'ma%20handle%20all%20business...%20I'ma%20take%20care%20my%20mama&author=Quavo%20%E2%80%94%20Migos" width="100%"/>
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical&quote=Serotonin%2C%20that's%20a%20cool%20type%20mix%0AOxycontin%2C%20mix%20it%20with%20balloons&author=Type%20Shii" width="100%"/>
 </div>
 
 <br>
 
 <div align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Google+Sans&weight=600&size=22&pause=1000&color=60A5FA&center=true&vCenter=true&width=480&lines=Thanks+for+stopping+by+%F0%9F%91%8B;Let's+build+something+real" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Google+Sans&weight=600&size=22&pause=1000&color=60A5FA&center=true&vCenter=true&width=500&lines=If+you+know%2C+you+know+%F0%9F%92%AF;Code+harder+than+the+beat" alt="Typing SVG" />
   </a>
 </div>
 
