@@ -12,7 +12,6 @@
 
 <br>
 
-<!-- ==================== CONNECT ==================== -->
 <div align="center">
   <h3 style="color:#94A3B8; letter-spacing:3px; font-weight:400;">CONNECT WITH ME</h3>
 </div>
@@ -50,7 +49,6 @@
 
 <br>
 
-<!-- ==================== LANGUAGES & TOOLS ==================== -->
 <div align="center">
   <h3 style="color:#94A3B8; letter-spacing:3px; font-weight:400;">LANGUAGES & TOOLS</h3>
 </div>
@@ -72,7 +70,6 @@
 
 <br>
 
-<!-- ==================== THE REPOSITORIES ==================== -->
 <div align="center">
   <h3 style="color:#94A3B8; letter-spacing:3px; font-weight:400;">THE REPOSITORIES</h3>
 </div>
@@ -90,23 +87,6 @@
 
 <br>
 
-<!-- ==================== GITHUB STATS ==================== -->
-<div align="center">
-  <h3 style="color:#94A3B8; letter-spacing:3px; font-weight:400;">GITHUB STATS</h3>
-</div>
-
-<p align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=Synacwave&show_icons=true&hide_border=true&bg_color=0a0a0a&title_color=94A3B8&text_color=CBD5E1&icon_color=3B82F6&ring_color=1e3a5f" alt="GitHub Stats"/>
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Synacwave&layout=compact&hide_border=true&bg_color=0a0a0a&title_color=94A3B8&text_color=CBD5E1" alt="Top Languages"/>
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Synacwave&bg_color=0a0a0a&color=64748B&line=3B82F6&point=94A3B8&area=true&hide_border=true&radius=6" width="100%" alt="Contribution Graph"/>
-</p>
-
-<br>
-
-<!-- ==================== QUOTE ==================== -->
 <div align="center">
   <p style="color:#64748B; font-size:16px; font-style:italic; letter-spacing:0.5px; line-height:1.6;">
     “Serotonin, that's a cool type mix<br>
