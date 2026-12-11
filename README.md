@@ -92,8 +92,8 @@
     “Serotonin, that's a cool type mix<br>
     Oxycontin, mix it with balloons”
   </p>
-  <p style="color:#475569; font-size:13px; letter-spacing:2px; margin-top:6px;">
-    — TYPE SHIT
+  <p style="color:#475569; font-size:12px; letter-spacing:2px; margin-top:6px;">
+    TYPE SHIT
   </p>
 </div>
 
